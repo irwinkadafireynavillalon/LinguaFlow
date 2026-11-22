@@ -1,0 +1,6 @@
+{
+  "name": "LinguaShield",
+  "description": "Compañero conversacional de idiomas en tiempo real y Orquestador IA leal con reglamento de protección, protocolo Alpha, Almacenamiento Extendido y modo discreto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
